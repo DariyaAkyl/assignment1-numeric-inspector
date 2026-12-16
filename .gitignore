@@ -1,0 +1,25 @@
+# Compiled and temporary assembly / build files
+*.o
+*.obj
+*.out
+*.exe
+*.bin
+*.lst
+*.map
+*.ilk
+*.pdb
+
+# SASM and editor temporary / backup files
+*.bak
+*.tmp
+*~
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+
+# Windows and OneDrive system files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
