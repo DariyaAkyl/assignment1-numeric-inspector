@@ -58,6 +58,7 @@ The purpose of the project is to show how numbers of different sizes, like - byt
     - Signed addition: adds 'second_number' (8) to 'signed_number' (-37), and produces '-29' in memory.
 
 - Expected vs Actual Results:
+
 | Operation | Expression | Expected (Dec) | Actual (Dec) | Actual (Hex) | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Addition | 125 + 8 | 133 | 133 | 0x85 | Match |
